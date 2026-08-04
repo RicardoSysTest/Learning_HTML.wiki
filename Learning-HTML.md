@@ -3,7 +3,7 @@ This Wikipage are the personal notes about to how to write a HTML file. The idea
 
 ## Indice
 
-* [Titulos](#Guia para HTML)
+* [Titulos](#Etiquetas Heading)
 * Parrafos
 * Saltos de Linea
 * Linea Horizontal
