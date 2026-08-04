@@ -1,4 +1,3 @@
-## Etiquetas Heading
 La etiqueta HX se utiliza para indicar titulos dentro de la pagina web. Existen seis tipos de heading H[1-6]
 ```html
 <!DOCTYPE html>
