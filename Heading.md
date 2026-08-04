@@ -19,12 +19,12 @@ La etiqueta HX se utiliza para indicar titulos dentro de la pagina web. Existen 
     Es donde se agrega el contenido de nuestra web
     -->
     <body>
-        <h1>Mi Primer Blog/h1>
-        <h2>Mi Primer Blog/h2>
-        <h3>Mi Primer Blog/h3>
-        <h4>Mi Primer Blog/h4>
-        <h5>Mi Primer Blog/h5>
-        <h6>Mi Primer Blog/h6>
+        <h1>Mi Primer Blog</h1>
+        <h2>Mi Primer Blog</h2>
+        <h3>Mi Primer Blog</h3>
+        <h4>Mi Primer Blog</h4>
+        <h5>Mi Primer Blog</h5>
+        <h6>Mi Primer Blog</h6>
     </body>
 </html>
 ```
