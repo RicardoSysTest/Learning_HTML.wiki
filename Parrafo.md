@@ -1,4 +1,5 @@
 ## Parrafo
+Para escribir un parrafo en nuestro archivo de texto usamos el tag `<p></p>`
 ```html
 <!DOCTYPE html>
 <!--
