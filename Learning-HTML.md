@@ -1,5 +1,5 @@
 # Etiquestas Simples
-This Wikipage are the personal notes about to how to write a HTML file. The idea of this Wiki Page, is in case that you have a doubt regarding how to write some basic HTML code. 
+This Wikipage are the personal notes about to how to write a HTML file. The idea of this Wiki Page, is in case that you have a doubt regarding how to write some basic HTML code. Visit this page an an revisit the notes to know to refresh the information.
 
 ## Indice
 
