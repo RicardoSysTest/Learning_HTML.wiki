@@ -2,7 +2,7 @@ This Wikipage are the personal notes about to how to write a HTML file. The idea
 
 ## Indice
 
-* [Titulos](#etiquetas-heading)
+* [Titulos](https://github.com/RicardoSysTest/Learning_HTML/wiki/Heading)
 * [Parrafos](#parrafos)
 * Saltos de Linea
 * Linea Horizontal
