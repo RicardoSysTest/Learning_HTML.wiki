@@ -20,15 +20,11 @@ La etiqueta HX se utiliza para indicar titulos dentro de la pagina web. Existen 
     -->
     <body>
         <h1>Mi Primer Blog/h1>
-        <hr>
-        <p>
-            Como creo que se debe de pensar. Creo que el primer paso para 
-            pensar correctamente es escuhar la informacion que se recive. Si 
-            la informacion la estoy leyendo primero debo de retener en mi cabeza
-            y posteriormente deberia de estar escribiendo a reposando (retro-rastreo)
-            para ver si estoy comprendiendo la informacion. Para procesar la informacion
-            primero debo de busacar resumirla. 
-        </p>
+        <h2>Mi Primer Blog/h2>
+        <h3>Mi Primer Blog/h3>
+        <h4>Mi Primer Blog/h4>
+        <h5>Mi Primer Blog/h5>
+        <h6>Mi Primer Blog/h6>
     </body>
 </html>
 ```
