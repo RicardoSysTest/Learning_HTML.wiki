@@ -43,7 +43,7 @@ Dentro de las etiqueta de `html` vamos tener dos etiquetas. La primera es la de 
 </html>
 ```
 
-La segunda etiqueta que vamos a encontrar es la etiqueta de `body` en ella agramos el contenido de nuestra web
+La segunda etiqueta que vamos a encontrar es la etiqueta de `body` en ella agregamos el contenido de nuestra web
 
 ```html
 <!DOCTYPE html>
