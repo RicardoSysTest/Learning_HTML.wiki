@@ -8,7 +8,7 @@ This Wikipage are the personal notes about to how to write a HTML file. The idea
 * Linea Horizontal
 * Comentarios
 * Negritas
-* Citas 
+* [Citas](https://github.com/RicardoSysTest/Learning_HTML/wiki/Citas) 
 * Codigo
 
 ## Guia para HTML
