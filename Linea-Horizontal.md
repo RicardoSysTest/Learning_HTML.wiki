@@ -1,4 +1,4 @@
-Linea Horizontal utiliza la etiqueta de `<hr>` con ella vamos a agregar una linea horizontal:
+Linea Horizontal utiliza la etiqueta de `<hr/>` con ella vamos a agregar una linea horizontal:
 ```html
 <p>El primer tema del cual vamos a hablar sera como crear acuerdos</p>
 <hr>
