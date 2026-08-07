@@ -15,6 +15,14 @@ Para crear un formulario usamos la etiqueta de `<form></form>`. El formulario es
         <input id="user" type="text" name="user" placeholder="Escribe tu nombre de usuario">
     </form>
 ```
+Si nosotros agregamos otro input que se llame subbit este tomara todos los daos del dormulario y los llevara a la direecion que definamos en la propiedad accion. Otra propiedad que tendremos sera `method`  
+```html
+    <form action="/formulario" method="GET">
+        <label for="user">Usuarios</label>
+        <input id="user" type="text" name="user" placeholder="Escribe tu nombre de usuario">
+    </form>
+```
+
 ## input
 Cuando llenamos el formulario con los datos de entrada del usuario estos se envian como un objeto, el cual tendra una llave y un valor. El valor se define en la propiedad y la llava de define en la propierda de "name".
 
