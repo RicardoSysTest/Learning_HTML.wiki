@@ -8,31 +8,31 @@
 * Tablas
 
 ## Formularios
-
+Para crear un formulario usamos la etiqueta de `<form></form>`. El formulario es una etiqueta completaja porque dentro tendremos la opcion de agregar mas elementos que nos permita recivir entradas del Usuario. Dentro de los formularios tendemos la etiqueta de label que nos permite describir una entrada o dato que esperamos recibir del usaurio. La segunda que podemos agregar sera input.  Estas dos etiquetas pueden correlacionarese a traves de las propiedas de for  en el label y id en el onput:
 ```html
-    <!--Para crear un formulario usarmos la etiqueta de form-->
     <form action="">
-        <!--
-            Para ligar la etiqueta con el input usamos las propiedass de for en el label y id en el 
-            input para definir la relacion entre elementos.
-        -->
         <label for="user">Usuarios</label>
-        <!-- 
-            Cuando se llena el formulario los datos de input se envair al servidor como un objeto
-            donde el objeto usara la llave como con el valor que definimos en la propiedad comentario
-            y el contenido sera aquello que hemos ingresado en nuesto formaulario
-        -->
+        <input id="user" type="text" name="user" placeholder="Escribe tu nombre de usuario">
+    </form>
+```
+## input
+Cuando llenamos el formulario con los datos de entrada del usuario estos se envian como un objeto, el cual tendra una llave y un valor. El valor se define en la propiedad y la llava de define en la propierda de "name".
+
+Ahora hablemos sobre los tipos de entradas que les podemos que puede tener el usuario. Este tipo de input se define en la propiedad type y pued tomas los siguientes valores:
+
+* email
+* submit
+* password
+* checkbox
+* radio
+* file
+
+## textarea
+El textarea es un elemento dentro del formulario que nos permite agregar una gran cantidad de texto para ingresar diferentes valores. Podemos definir su tamaña usando las propiedad `cols` & `rows`:
+```html
+    <form action="">
+        <label for="user">Usuarios</label>
         <input id="user" type="text" name="comentarios" placeholder="Placeholder">
-        <!-- 
-            Para tener diferentes inputs en el formaulario usamos la propiedad de type y este
-            puede tener valores como: 
-                * submit
-                * email
-                * password
-                * checkbox
-                * radio
-                * file 
-         -->
         <input id="sendButton" type="submit" >
         <hr>
         <textarea id="comment" type="text" name="comentarios" placeholder="Comentario" cols="100" rows="10"></textarea>
