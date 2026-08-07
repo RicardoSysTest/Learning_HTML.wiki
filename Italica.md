@@ -1,0 +1,1 @@
+Para colocar el texto con enfasis podemos usar dos etiquetas `<i></i>` or `<em></em>`
