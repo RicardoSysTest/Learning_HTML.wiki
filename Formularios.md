@@ -53,6 +53,24 @@ Para el input de tipo submit le podemos cambiar el nombre del texto con la propi
    <input type="file" />
 </form>
 ```
+Otra propiedad que le podemos agregar a los inputs es la propiedad de placeholder que nos dara un texto dentro del input que se usar como una guia o accion que se quiere realizar
+```html
+<form>
+   <input type="number" />
+   <br />
+   <input type="email" placeholder="Escribe tu correo e-mail de uso personal"/>
+   <br />
+   <input type="submit" value="enviar"/>
+   <br />
+   <input type="password" />
+   <br />
+   <input type="checkbox" />
+   <br />
+   <input type="radio" />
+    <br />
+   <input type="file" />
+</form>
+```
 
 ## textarea
 El textarea es un elemento dentro del formulario que nos permite agregar una gran cantidad de texto para ingresar diferentes valores. Podemos definir su tamaña usando las propiedad `cols` & `rows`:
@@ -83,5 +101,41 @@ Select nos muestra opciones que vamos a poder seleccionar usando la etiqueta de 
       <option value="gohan">Gohan/option>
       <option value="vegeta">Vegeta</option>
    </select>
+</form>
+```
+
+## Label
+La etiqueta de label nos ayuda a asignar una etiqueta cada input. 
+```html
+<form>
+   <label>Correo</label>
+   <input type="number" />
+</form>
+```
+
+## Fieldset
+Se utilizar para agrupar campos dentro del formulario
+```html
+<form>
+   <fieldset>
+     <label>Correo</label>
+     <input type="number" />
+     <label>Password</label>
+     <input type="password" />
+   <fieldset>
+</form>
+```
+
+## Legend
+Esta etiqueta nos permite asignarle el texto caracteristico a fielset
+```html
+<form>
+   <legend>Login</legend>
+   <fieldset>
+     <label>Correo</label>
+     <input type="number" />
+     <label>Password</label>
+     <input type="password" />
+   <fieldset>
 </form>
 ```
