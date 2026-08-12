@@ -76,6 +76,7 @@ A este elemento que se abre y cierra le podemos pasar varios elementos como etiq
 
 ## Select
 Select nos muestra opciones que vamos a poder seleccionar usando la etiqueta de option. Dentro debemos de definir que valor va a contener la seleccion. para eso a option la asignamos un valor a la propiedad value
+```html
 <form>
    <select>
       <option value="goku">Goku</option>
