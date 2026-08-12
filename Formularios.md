@@ -24,9 +24,9 @@ Si nosotros agregamos otro input que se llame subbit este tomara todos los daos 
 ```
 
 ## input
-Cuando llenamos el formulario con los datos de entrada del usuario estos se envian como un objeto, el cual tendra una llave y un valor. El valor se define en la propiedad y la llava de define en la propierda de "name".
+Cuando llenamos el formulario con los datos de entrada del usuario estos se envian un objeto, el cual tendra una llave y un valor. El valor se define en la propiedad y la llave de define en la propiedad de "name".
 
-Ahora hablemos sobre los tipos de entradas que les podemos que puede tener el usuario. Este tipo de input se define en la propiedad type y pued tomas los siguientes valores:
+Ahora hablemos sobre los tipos de entradas que les podemos que puede generar el usuario. Este tipo de input se define en la propiedad type y puede tomar los siguientes valores:
 
 * email
 * submit
@@ -34,6 +34,22 @@ Ahora hablemos sobre los tipos de entradas que les podemos que puede tener el us
 * checkbox
 * radio
 * file
+
+```html
+<form>
+   <input type="email" />
+   <br />
+   <input type="submit" />
+   <br />
+   <input type="password" />
+   <br />
+   <input type="checkbox" />
+   <br />
+   <input type="radio" />
+    <br />
+   <input type="file" />
+</form>
+```
 
 ## textarea
 El textarea es un elemento dentro del formulario que nos permite agregar una gran cantidad de texto para ingresar diferentes valores. Podemos definir su tamaña usando las propiedad `cols` & `rows`:
