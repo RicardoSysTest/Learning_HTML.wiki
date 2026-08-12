@@ -3,7 +3,7 @@
 ## Indice
 
 * Fomularios
-* Botones
+* [Botones](#botones)
 * Listas
 * Tablas
 
@@ -64,3 +64,5 @@ El textarea es un elemento dentro del formulario que nos permite agregar una gra
         <textarea id="comment" type="text" name="comentarios" placeholder="Comentario" cols="100" rows="10"></textarea>
     </form>
 ```
+
+## Botones
