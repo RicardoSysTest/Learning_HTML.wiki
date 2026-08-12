@@ -35,13 +35,14 @@ Ahora hablemos sobre los tipos de entradas que les podemos que puede generar el 
 * radio
 * file
 
+Para el input de tipo submit le podemos cambiar el nombre del texto con la propiedad de value
 ```html
 <form>
    <input type="number" />
    <br />
    <input type="email" />
    <br />
-   <input type="submit" />
+   <input type="submit" value="enviar"/>
    <br />
    <input type="password" />
    <br />
@@ -66,3 +67,20 @@ El textarea es un elemento dentro del formulario que nos permite agregar una gra
 ```
 
 ## Botones
+A este elemento que se abre y cierra le podemos pasar varios elementos como etiquetar o iconos. 
+```html
+<form>
+   <button>Aceptar</button>
+</form>
+```
+
+## Select
+Select nos muestra opciones que vamos a poder seleccionar usando la etiqueta de option. Dentro debemos de definir que valor va a contener la seleccion. para eso a option la asignamos un valor a la propiedad value
+<form>
+   <select>
+      <option value="goku">Goku</option>
+      <option value="gohan">Gohan/option>
+      <option value="vegeta">Vegeta</option>
+   </select>
+</form>
+```
