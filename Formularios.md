@@ -37,6 +37,8 @@ Ahora hablemos sobre los tipos de entradas que les podemos que puede generar el 
 
 ```html
 <form>
+   <input type="number" />
+   <br />
    <input type="email" />
    <br />
    <input type="submit" />
