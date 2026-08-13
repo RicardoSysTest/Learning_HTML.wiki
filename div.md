@@ -11,7 +11,8 @@ Esta es una etiqueta de uso frecuente y normalmente se usa para indicar la divis
 </div>
 ```
 ## Estilos
-````css
+Un estilo generico: 
+```css
 div{
 	 border: 1px solid [#09f](https://github.com/RicardoSysTest/Learning_HTML/wiki/div/_edit#09f);
 	 width: 150px;
@@ -20,7 +21,7 @@ div{
 }
 ```
 
-## Como Centrar un div
+### Como Centrar un div
 1. Opcion
 ```css
 main{
@@ -56,6 +57,7 @@ div{
 	transform: translate(-50%, -50%);
 }
 ```
+
 5. Opcion the best
 ```css
 main{
