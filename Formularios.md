@@ -105,13 +105,23 @@ Select nos muestra opciones que vamos a poder seleccionar usando la etiqueta de 
 ```
 
 ## Label
-La etiqueta de label nos ayuda a asignar una etiqueta cada input. 
+La etiqueta de label nos ayuda a asignar una etiqueta a cada input. El **Elemento HTML `<label>`** representa una etiqueta para un elemento en una interfaz de usuario. Este puede estar asociado con un control ya sea mediante la utilizacion del atributo `for` o ubicando el control dentro del elemento label. Tal control es llamado "el control etiquetado" del elemento label.
 ```html
 <form>
    <label>Correo</label>
    <input type="number" />
 </form>
 ```
+
+### Atributos globales: 
+* **accesskye:** Una tecla de atajo para acceder a este elemento desde el teclado
+*  **for** : El ID del elemento de formulario etiquetable relacionado en el mismo documento que el elemento label. El primer elemento en el documento con tal ID que coincida con el dispuesto en el atributo for será el control etiquetado para este elemento.
+```html
+	<!-- Un simple ejemplo de un label con atriburtos for -->
+	<label for="Name">Click Me </label>	
+	<!-- Observe que no hay eqiquesta de cierre-->
+	<input type="text" id="Name" name="Name"/>
+``` 
 
 ## Fieldset
 Se utilizar para agrupar campos dentro del formulario
