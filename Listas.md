@@ -9,7 +9,15 @@ Listar elementos
    <li>List Item</li>
 </ol>
 ```
-
+Para indicar que queremos que comience desde un valor definido podemos usar la propiedad de `value`:
+```html
+<!-- Ordered List -->
+<ol>
+   <li value="50">List Item</li>
+   <li>List Item</li>
+   <li>List Item</li>
+</ol>
+```
 ## Lista no Ordenada
 ```html
 <!-- Un-Ordered List -->
