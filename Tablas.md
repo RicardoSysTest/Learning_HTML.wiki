@@ -59,12 +59,13 @@ Podemos estilizar mas nuestra tabla agregando mas estilo en el documento de html
  <header>
   <style>
     table, th, td{
-    
+      border: 1px solid black;
+      
     }
   </style>
  <header>
  <body>
-   <table style="border: 1px solid black;">
+   <table style="width: 500px">
      <tr>
        <th>Start Time</th>
        <th>Task Name</th>
@@ -77,6 +78,44 @@ Podemos estilizar mas nuestra tabla agregando mas estilo en el documento de html
        <td>Ir al GYM para no tener problemas de Salud</td>
        <td> 11:00 am</td>
      </tr>
+   </table>
+ </body>
+<html>
+```
+Agrupemos a los elementos de nuestras tablas con el tag de `thead`: 
+```
+<!DOCTYPE>
+<html>
+ <header>
+  <style>
+    table, th, td{
+      border: 1px solid black;
+      
+    }
+  </style>
+ <header>
+ <body>
+   <table style="width: 500px">
+     <thead>
+         <tr>
+           <th>Start Time</th>
+           <th>Task Name</th>
+           <th>Task Description</th>
+           <th>End Name</th>
+         </tr>
+     </thead>
+     <tbody>
+         <tr>
+           <td> 10:03 am</td>
+           <td>GYM</td>
+           <td>Ir al GYM para no tener problemas de Salud</td>
+           <td> 11:00 am</td>
+         </tr>
+     <tbody>
+        <td>Total</td>
+        <td>1 hora</td>
+     <tfoot>
+     </tfoot>
    </table>
  </body>
 <html>
