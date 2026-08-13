@@ -28,8 +28,8 @@ Tambien podemos anidar una lista:
    <li>List Item</li>
    <li>
       <ol>
-         <li>Sub Element List</li>
-         <li>Sub Element List</li>
+         <li style="list-style-type: lower-alpha;">Sub Element List</li>
+         <li style="list-style-type: lower-alpha;">Sub Element List</li>
       </ol>
    </li>
 </ol>
