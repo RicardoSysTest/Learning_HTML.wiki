@@ -18,6 +18,23 @@ Para indicar que queremos que comience desde un valor definido podemos usar la p
    <li>List Item</li>
 </ol>
 ```
+
+Tambien podemos anidar una lista: 
+```html
+<!-- Ordered List -->
+<ol>
+   <li value="50">List Item</li>
+   <li>List Item</li>
+   <li>List Item</li>
+   <li>
+      <ol>
+         <li>Sub Element List</li>
+         <li>Sub Element List</li>
+      </ol>
+   </li>
+</ol>
+```
+
 ## Lista no Ordenada
 ```html
 <!-- Un-Ordered List -->
