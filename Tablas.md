@@ -16,7 +16,6 @@ Dentro del tag `table` podemos agregar el "table-row" or `tr`y dentro definiremo
   </tr>
 </table>
 ```
-
 Ahora que hemos definido las cabeceras de nuestra tabla, deberemos definir el contenido. Para ellos agreamos otro table row pero ahora con le indicaremos que agregaremos un table data.
 ```html
 <table>
@@ -51,4 +50,34 @@ Si queremos visualizar de mejor manera la tabla podemos agregar algo de estilo. 
     <td> 11:00 am</td>
   </tr>
 </table>
+```
+
+Podemos estilizar mas nuestra tabla agregando mas estilo en el documento de html:
+```
+<!DOCTYPE>
+<html>
+ <header>
+  <style>
+    table, th, td{
+    
+    }
+  </style>
+ <header>
+ <body>
+   <table style="border: 1px solid black;">
+     <tr>
+       <th>Start Time</th>
+       <th>Task Name</th>
+       <th>Task Description</th>
+       <th>End Name</th>
+     </tr>
+     <tr>
+       <td> 10:03 am</td>
+       <td>GYM</td>
+       <td>Ir al GYM para no tener problemas de Salud</td>
+       <td> 11:00 am</td>
+     </tr>
+   </table>
+ </body>
+<html>
 ```
