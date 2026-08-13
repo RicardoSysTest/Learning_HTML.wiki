@@ -16,3 +16,21 @@ Dentro del tag `table` podemos agregar el "table-row" or `tr`y dentro definiremo
   </tr>
 </table>
 ```
+
+Ahora que hemos definido las cabeceras de nuestra tabla, deberemos definir el contenido. Para ellos agreamos otro table row pero ahora con le indicaremos que agregaremos un table data.
+```html
+<table>
+  <tr>
+    <th>Start Time</th>
+    <th>Task Name</th>
+    <th>Task Description</th>
+    <th>End Name</th>
+  </tr>
+  <tr>
+    <td> 10:03 am</td>
+    <td>GYM</td>
+    <td>Ir al GYM para no tener problemas del Salud</td>
+    <td> 11:00 am</td>
+  </tr>
+</table>
+```
