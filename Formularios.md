@@ -22,6 +22,11 @@ Si nosotros agregamos otro input que se llame subbit este tomara todos los daos 
         <input id="user" type="text" name="user" placeholder="Escribe tu nombre de usuario">
     </form>
 ```
+Todos sus atributos son opcionales, pero es una práctica estándar establecer siempre al menos los atributos [`[action](https://developer.mozilla.org/es/docs/Web/HTML/Attributes/action)`](https://developer.mozilla.org/es/docs/Web/HTML/Attributes/action "This is a link to an unwritten page") y [`[method](https://developer.mozilla.org/es/docs/Web/HTML/Attributes/method)`](https://developer.mozilla.org/es/docs/Web/HTML/Attributes/method "This is a link to an unwritten page"):
+
+- El atributo `action` define la ubicación (URL) donde se envían los datos que el formulario ha recopilado cuando se validan.
+
+- El atributo `method` define con qué método HTTP se envían los datos (generalmente `get` o `post`).
 
 ## input
 Cuando llenamos el formulario con los datos de entrada del usuario estos se envian un objeto, el cual tendra una llave y un valor. El valor se define en la propiedad y la llave de define en la propiedad de "name".
